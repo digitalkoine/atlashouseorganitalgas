@@ -1,6 +1,6 @@
 # Atlante narrativo degli articoli
 
-Repository pronto per pubblicare su **GitHub Pages** un atlante narrativo dei luoghi menzionati nel corpus.
+Link per l'atlas: https://digitalkoine.github.io/atlashouseorganitalgas/ 
 
 ## Contenuto della cartella
 
